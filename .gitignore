@@ -1,0 +1,20 @@
+# Local builds and inference
+bin/
+obj/
+node_modules/
+*.gguf
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
+*.user
+.vs/
+.idea/
+.DS_Store
+
+# Re-recorded media
+frames/
+*.wav
+*.mp4
+times.json
