@@ -1,0 +1,10 @@
+--- a/src/Pricing.cs
++++ b/src/Pricing.cs
+@@ -9,6 +9,6 @@
+ 
+     private static int WithCoupon(int cents, string promo)
+     {
+-        return promo.Trim() == "SAVE10" ? cents - 1000 : cents;
++        return promo?.Trim() == "SAVE10" ? cents - 1000 : cents;
+     }
+ }
