@@ -1,0 +1,138 @@
+{"step": "before", "ms": 87, "data": {"status": 200, "body": "{\"due\":8000}"}}
+{"step": "fault", "ms": 156, "data": {"status": 500, "trace": "System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at <>c__DisplayClass0_0.<<Main>$>b__5 in Program.cs:line 26", "request": {"cents": 8000, "promo": null}}}
+{"step": "model", "ms": 171, "data": {"round": 1, "input": {"source": "public static class Pricing\n{\n    public static int Due(int cents, string promo)\n    {\n        if (cents < 1000)\n            return cents;\n        return WithCoupon(cents, promo);\n    }\n\n    private static int WithCoupon(int cents, string promo)\n    {\n        return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;\n    }\n}\n", "trace": "System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at <>c__DisplayClass0_0.<<Main>$>b__5 in Program.cs:line 26", "request": {"cents": 8000, "promo": null}, "feedback": ""}}}
+{"step": "chunk", "ms": 22202, "data": {"text": "LINE"}}
+{"step": "chunk", "ms": 22831, "data": {"text": " "}}
+{"step": "chunk", "ms": 23315, "data": {"text": "1"}}
+{"step": "chunk", "ms": 23982, "data": {"text": "2"}}
+{"step": "chunk", "ms": 24399, "data": {"text": "\n"}}
+{"step": "chunk", "ms": 24842, "data": {"text": "PATCH"}}
+{"step": "chunk", "ms": 25195, "data": {"text": " return"}}
+{"step": "chunk", "ms": 25517, "data": {"text": " promo"}}
+{"step": "chunk", "ms": 25927, "data": {"text": ".Trim"}}
+{"step": "chunk", "ms": 26478, "data": {"text": "()"}}
+{"step": "chunk", "ms": 27160, "data": {"text": " =="}}
+{"step": "chunk", "ms": 27676, "data": {"text": " \""}}
+{"step": "chunk", "ms": 28157, "data": {"text": "SAVE"}}
+{"step": "chunk", "ms": 29171, "data": {"text": "1"}}
+{"step": "chunk", "ms": 31350, "data": {"text": "0"}}
+{"step": "chunk", "ms": 32303, "data": {"text": "\""}}
+{"step": "chunk", "ms": 33266, "data": {"text": " ?"}}
+{"step": "chunk", "ms": 33948, "data": {"text": " cents"}}
+{"step": "chunk", "ms": 34381, "data": {"text": " -"}}
+{"step": "chunk", "ms": 34940, "data": {"text": " "}}
+{"step": "chunk", "ms": 35547, "data": {"text": "1"}}
+{"step": "chunk", "ms": 36189, "data": {"text": "0"}}
+{"step": "chunk", "ms": 36580, "data": {"text": "0"}}
+{"step": "chunk", "ms": 37151, "data": {"text": "0"}}
+{"step": "chunk", "ms": 37781, "data": {"text": " :"}}
+{"step": "chunk", "ms": 38365, "data": {"text": " cents"}}
+{"step": "chunk", "ms": 38675, "data": {"text": ";\n"}}
+{"step": "chunk", "ms": 39023, "data": {"text": "Check"}}
+{"step": "chunk", "ms": 39347, "data": {"text": "("}}
+{"step": "chunk", "ms": 39756, "data": {"text": "8"}}
+{"step": "chunk", "ms": 40521, "data": {"text": "0"}}
+{"step": "chunk", "ms": 41005, "data": {"text": "0"}}
+{"step": "chunk", "ms": 41540, "data": {"text": "0"}}
+{"step": "chunk", "ms": 42834, "data": {"text": ","}}
+{"step": "chunk", "ms": 43870, "data": {"text": " null"}}
+{"step": "chunk", "ms": 44581, "data": {"text": ","}}
+{"step": "chunk", "ms": 45186, "data": {"text": " "}}
+{"step": "chunk", "ms": 45611, "data": {"text": "8"}}
+{"step": "chunk", "ms": 46505, "data": {"text": "0"}}
+{"step": "chunk", "ms": 47099, "data": {"text": "0"}}
+{"step": "chunk", "ms": 47537, "data": {"text": "0"}}
+{"step": "chunk", "ms": 48104, "data": {"text": ");\n"}}
+{"step": "chunk", "ms": 48446, "data": {"text": "Check"}}
+{"step": "chunk", "ms": 48807, "data": {"text": "("}}
+{"step": "chunk", "ms": 49178, "data": {"text": "8"}}
+{"step": "chunk", "ms": 49614, "data": {"text": "0"}}
+{"step": "chunk", "ms": 49995, "data": {"text": "0"}}
+{"step": "chunk", "ms": 50362, "data": {"text": "0"}}
+{"step": "chunk", "ms": 51105, "data": {"text": ","}}
+{"step": "chunk", "ms": 51411, "data": {"text": " \""}}
+{"step": "chunk", "ms": 51763, "data": {"text": "SAVE"}}
+{"step": "chunk", "ms": 52068, "data": {"text": "1"}}
+{"step": "chunk", "ms": 52361, "data": {"text": "0"}}
+{"step": "chunk", "ms": 52654, "data": {"text": "\","}}
+{"step": "chunk", "ms": 52921, "data": {"text": " "}}
+{"step": "chunk", "ms": 53264, "data": {"text": "7"}}
+{"step": "chunk", "ms": 53831, "data": {"text": "0"}}
+{"step": "chunk", "ms": 54317, "data": {"text": "0"}}
+{"step": "chunk", "ms": 54674, "data": {"text": "0"}}
+{"step": "chunk", "ms": 55064, "data": {"text": ");"}}
+{"step": "chunk", "ms": 55592, "data": {"text": ""}}
+{"step": "proposal", "ms": 55593, "data": {"line": 12, "replacement": "return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;", "regression": "Check(8000, null, 8000);", "discount": "Check(8000, \"SAVE10\", 7000);"}}
+{"step": "red", "ms": 55900, "data": {"test": "Check(8000, null, 8000);", "exception": "NullReferenceException", "discountPassed": true}}
+{"step": "diff", "ms": 55955, "data": {"line": 12, "old": "return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;", "replacement": "return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;"}}
+{"step": "rejected", "ms": 55961, "data": {"round": 1, "feedback": "Last attempt: {\"line\":12,\"replacement\":\"return promo.Trim() == \\\"SAVE10\\\" ? cents - 1000 : cents;\",\"regression\":\"Check(8000, null, 8000);\",\"discount\":\"Check(8000, \\\"SAVE10\\\", 7000);\"} Rejected: Object reference not set to an instance of an object."}}
+{"step": "model", "ms": 55963, "data": {"round": 2, "input": {"source": "public static class Pricing\n{\n    public static int Due(int cents, string promo)\n    {\n        if (cents < 1000)\n            return cents;\n        return WithCoupon(cents, promo);\n    }\n\n    private static int WithCoupon(int cents, string promo)\n    {\n        return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;\n    }\n}\n", "trace": "System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at <>c__DisplayClass0_0.<<Main>$>b__5 in Program.cs:line 26", "request": {"cents": 8000, "promo": null}, "feedback": "Last attempt: {\"line\":12,\"replacement\":\"return promo.Trim() == \\\"SAVE10\\\" ? cents - 1000 : cents;\",\"regression\":\"Check(8000, null, 8000);\",\"discount\":\"Check(8000, \\\"SAVE10\\\", 7000);\"} Rejected: Object reference not set to an instance of an object."}}}
+{"step": "chunk", "ms": 86398, "data": {"text": "LINE"}}
+{"step": "chunk", "ms": 87755, "data": {"text": " "}}
+{"step": "chunk", "ms": 88049, "data": {"text": "1"}}
+{"step": "chunk", "ms": 88492, "data": {"text": "2"}}
+{"step": "chunk", "ms": 88937, "data": {"text": "\n"}}
+{"step": "chunk", "ms": 89245, "data": {"text": "PATCH"}}
+{"step": "chunk", "ms": 89893, "data": {"text": " return"}}
+{"step": "chunk", "ms": 90304, "data": {"text": " promo"}}
+{"step": "chunk", "ms": 90815, "data": {"text": "?."}}
+{"step": "chunk", "ms": 91361, "data": {"text": "Trim"}}
+{"step": "chunk", "ms": 91805, "data": {"text": "()"}}
+{"step": "chunk", "ms": 92201, "data": {"text": " =="}}
+{"step": "chunk", "ms": 92600, "data": {"text": " \""}}
+{"step": "chunk", "ms": 93435, "data": {"text": "SAVE"}}
+{"step": "chunk", "ms": 94118, "data": {"text": "1"}}
+{"step": "chunk", "ms": 94798, "data": {"text": "0"}}
+{"step": "chunk", "ms": 95414, "data": {"text": "\""}}
+{"step": "chunk", "ms": 95744, "data": {"text": " ?"}}
+{"step": "chunk", "ms": 96090, "data": {"text": " cents"}}
+{"step": "chunk", "ms": 96620, "data": {"text": " -"}}
+{"step": "chunk", "ms": 97050, "data": {"text": " "}}
+{"step": "chunk", "ms": 97594, "data": {"text": "1"}}
+{"step": "chunk", "ms": 98240, "data": {"text": "0"}}
+{"step": "chunk", "ms": 98675, "data": {"text": "0"}}
+{"step": "chunk", "ms": 99327, "data": {"text": "0"}}
+{"step": "chunk", "ms": 99849, "data": {"text": " :"}}
+{"step": "chunk", "ms": 100192, "data": {"text": " cents"}}
+{"step": "chunk", "ms": 100725, "data": {"text": ";\n"}}
+{"step": "chunk", "ms": 101323, "data": {"text": "Check"}}
+{"step": "chunk", "ms": 102049, "data": {"text": "("}}
+{"step": "chunk", "ms": 102868, "data": {"text": "8"}}
+{"step": "chunk", "ms": 103956, "data": {"text": "0"}}
+{"step": "chunk", "ms": 104641, "data": {"text": "0"}}
+{"step": "chunk", "ms": 105777, "data": {"text": "0"}}
+{"step": "chunk", "ms": 107574, "data": {"text": ","}}
+{"step": "chunk", "ms": 109534, "data": {"text": " null"}}
+{"step": "chunk", "ms": 109959, "data": {"text": ","}}
+{"step": "chunk", "ms": 110817, "data": {"text": " "}}
+{"step": "chunk", "ms": 111617, "data": {"text": "8"}}
+{"step": "chunk", "ms": 113175, "data": {"text": "0"}}
+{"step": "chunk", "ms": 113921, "data": {"text": "0"}}
+{"step": "chunk", "ms": 114705, "data": {"text": "0"}}
+{"step": "chunk", "ms": 115616, "data": {"text": ");\n"}}
+{"step": "chunk", "ms": 116080, "data": {"text": "Check"}}
+{"step": "chunk", "ms": 116558, "data": {"text": "("}}
+{"step": "chunk", "ms": 117615, "data": {"text": "8"}}
+{"step": "chunk", "ms": 118212, "data": {"text": "0"}}
+{"step": "chunk", "ms": 118693, "data": {"text": "0"}}
+{"step": "chunk", "ms": 119043, "data": {"text": "0"}}
+{"step": "chunk", "ms": 119414, "data": {"text": ","}}
+{"step": "chunk", "ms": 119739, "data": {"text": " \""}}
+{"step": "chunk", "ms": 120227, "data": {"text": "SAVE"}}
+{"step": "chunk", "ms": 120755, "data": {"text": "1"}}
+{"step": "chunk", "ms": 121376, "data": {"text": "0"}}
+{"step": "chunk", "ms": 122189, "data": {"text": "\","}}
+{"step": "chunk", "ms": 122831, "data": {"text": " "}}
+{"step": "chunk", "ms": 123405, "data": {"text": "7"}}
+{"step": "chunk", "ms": 125086, "data": {"text": "0"}}
+{"step": "chunk", "ms": 126085, "data": {"text": "0"}}
+{"step": "chunk", "ms": 126742, "data": {"text": "0"}}
+{"step": "chunk", "ms": 127437, "data": {"text": ");"}}
+{"step": "chunk", "ms": 128513, "data": {"text": ""}}
+{"step": "proposal", "ms": 128519, "data": {"line": 12, "replacement": "return promo?.Trim() == \"SAVE10\" ? cents - 1000 : cents;", "regression": "Check(8000, null, 8000);", "discount": "Check(8000, \"SAVE10\", 7000);"}}
+{"step": "red", "ms": 128710, "data": {"test": "Check(8000, null, 8000);", "exception": "NullReferenceException", "discountPassed": true}}
+{"step": "diff", "ms": 128840, "data": {"line": 12, "old": "return promo.Trim() == \"SAVE10\" ? cents - 1000 : cents;", "replacement": "return promo?.Trim() == \"SAVE10\" ? cents - 1000 : cents;"}}
+{"step": "green", "ms": 128843, "data": {"tests": ["Check(8000, null, 8000);", "Check(8000, \"SAVE10\", 7000);"], "passed": 2}}
+{"step": "gate", "ms": 128860, "data": {"passed": 36, "probes": [{"cents": 999, "promo": null, "expected": 999, "actual": 999}, {"cents": 999, "promo": "", "expected": 999, "actual": 999}, {"cents": 999, "promo": "  ", "expected": 999, "actual": 999}, {"cents": 999, "promo": "SAVE10", "expected": 999, "actual": 999}, {"cents": 999, "promo": "  SAVE10 ", "expected": 999, "actual": 999}, {"cents": 999, "promo": "save10", "expected": 999, "actual": 999}, {"cents": 999, "promo": "OTHER", "expected": 999, "actual": 999}, {"cents": 999, "promo": "XSAVE10", "expected": 999, "actual": 999}, {"cents": 999, "promo": "SAVE10!", "expected": 999, "actual": 999}, {"cents": 8000, "promo": null, "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "", "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "  ", "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "SAVE10", "expected": 7000, "actual": 7000}, {"cents": 8000, "promo": "  SAVE10 ", "expected": 7000, "actual": 7000}, {"cents": 8000, "promo": "save10", "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "OTHER", "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "XSAVE10", "expected": 8000, "actual": 8000}, {"cents": 8000, "promo": "SAVE10!", "expected": 8000, "actual": 8000}, {"cents": 10001, "promo": null, "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "", "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "  ", "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "SAVE10", "expected": 9001, "actual": 9001}, {"cents": 10001, "promo": "  SAVE10 ", "expected": 9001, "actual": 9001}, {"cents": 10001, "promo": "save10", "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "OTHER", "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "XSAVE10", "expected": 10001, "actual": 10001}, {"cents": 10001, "promo": "SAVE10!", "expected": 10001, "actual": 10001}, {"cents": 15500, "promo": null, "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "", "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "  ", "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "SAVE10", "expected": 14500, "actual": 14500}, {"cents": 15500, "promo": "  SAVE10 ", "expected": 14500, "actual": 14500}, {"cents": 15500, "promo": "save10", "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "OTHER", "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "XSAVE10", "expected": 15500, "actual": 15500}, {"cents": 15500, "promo": "SAVE10!", "expected": 15500, "actual": 15500}]}}
+{"step": "promoted", "ms": 128870, "data": {"scope": "sandbox"}}
+{"step": "recovered", "ms": 128943, "data": {"status": 200, "body": "{\"due\":8000}", "discount": "{\"due\":7000}"}}
