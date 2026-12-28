@@ -1,0 +1,201 @@
+{"step":"before","ms":64,"data":{"status":200,"body":"{\u0022due\u0022:8000}"}}
+{"step":"fault","ms":100,"data":{"status":500,"trace":"System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at \u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__5 in Program.cs:line 26","request":{"cents":8000,"promo":null}}}
+{"step":"model","ms":105,"data":{"round":1,"input":{"source":"public static class Pricing\n{\n    public static int Due(int cents, string promo)\n    {\n        if (cents \u003C 1000)\n            return cents;\n        return WithCoupon(cents, promo);\n    }\n\n    private static int WithCoupon(int cents, string promo)\n    {\n        return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;\n    }\n}\n","trace":"System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at \u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__5 in Program.cs:line 26","request":{"cents":8000,"promo":null},"feedback":""}}}
+{"step":"chunk","ms":19568,"data":{"text":"LINE"}}
+{"step":"chunk","ms":20203,"data":{"text":" "}}
+{"step":"chunk","ms":20497,"data":{"text":"1"}}
+{"step":"chunk","ms":20872,"data":{"text":"2"}}
+{"step":"chunk","ms":21250,"data":{"text":"\n"}}
+{"step":"chunk","ms":21879,"data":{"text":"PATCH"}}
+{"step":"chunk","ms":22398,"data":{"text":" return"}}
+{"step":"chunk","ms":22945,"data":{"text":" promo"}}
+{"step":"chunk","ms":23519,"data":{"text":".Trim"}}
+{"step":"chunk","ms":24300,"data":{"text":"()"}}
+{"step":"chunk","ms":24873,"data":{"text":" =="}}
+{"step":"chunk","ms":25451,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":26017,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":26438,"data":{"text":"1"}}
+{"step":"chunk","ms":26777,"data":{"text":"0"}}
+{"step":"chunk","ms":27065,"data":{"text":"\u0022"}}
+{"step":"chunk","ms":27426,"data":{"text":" ?"}}
+{"step":"chunk","ms":27717,"data":{"text":" cents"}}
+{"step":"chunk","ms":28003,"data":{"text":" -"}}
+{"step":"chunk","ms":28378,"data":{"text":" "}}
+{"step":"chunk","ms":28720,"data":{"text":"1"}}
+{"step":"chunk","ms":28953,"data":{"text":"0"}}
+{"step":"chunk","ms":29208,"data":{"text":"0"}}
+{"step":"chunk","ms":29567,"data":{"text":"0"}}
+{"step":"chunk","ms":29950,"data":{"text":" :"}}
+{"step":"chunk","ms":30444,"data":{"text":" cents"}}
+{"step":"chunk","ms":30766,"data":{"text":";\n"}}
+{"step":"chunk","ms":31031,"data":{"text":"Check"}}
+{"step":"chunk","ms":31389,"data":{"text":"("}}
+{"step":"chunk","ms":31690,"data":{"text":"8"}}
+{"step":"chunk","ms":32083,"data":{"text":"0"}}
+{"step":"chunk","ms":33492,"data":{"text":"0"}}
+{"step":"chunk","ms":34005,"data":{"text":"0"}}
+{"step":"chunk","ms":34374,"data":{"text":","}}
+{"step":"chunk","ms":34824,"data":{"text":" null"}}
+{"step":"chunk","ms":35031,"data":{"text":","}}
+{"step":"chunk","ms":35355,"data":{"text":" "}}
+{"step":"chunk","ms":35701,"data":{"text":"8"}}
+{"step":"chunk","ms":36010,"data":{"text":"0"}}
+{"step":"chunk","ms":36362,"data":{"text":"0"}}
+{"step":"chunk","ms":36703,"data":{"text":"0"}}
+{"step":"chunk","ms":37022,"data":{"text":");\n"}}
+{"step":"chunk","ms":37215,"data":{"text":"Check"}}
+{"step":"chunk","ms":37624,"data":{"text":"("}}
+{"step":"chunk","ms":37999,"data":{"text":"8"}}
+{"step":"chunk","ms":38322,"data":{"text":"0"}}
+{"step":"chunk","ms":38847,"data":{"text":"0"}}
+{"step":"chunk","ms":39212,"data":{"text":"0"}}
+{"step":"chunk","ms":39615,"data":{"text":","}}
+{"step":"chunk","ms":40171,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":40647,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":41056,"data":{"text":"1"}}
+{"step":"chunk","ms":41765,"data":{"text":"0"}}
+{"step":"chunk","ms":41888,"data":{"text":"\u0022,"}}
+{"step":"chunk","ms":42254,"data":{"text":" "}}
+{"step":"chunk","ms":42738,"data":{"text":"7"}}
+{"step":"chunk","ms":43055,"data":{"text":"0"}}
+{"step":"chunk","ms":43405,"data":{"text":"0"}}
+{"step":"chunk","ms":43726,"data":{"text":"0"}}
+{"step":"chunk","ms":44261,"data":{"text":");"}}
+{"step":"chunk","ms":44920,"data":{"text":""}}
+{"step":"proposal","ms":44929,"data":{"line":12,"replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","regression":"Check(8000, null, 8000);","discount":"Check(8000, \u0022SAVE10\u0022, 7000);"}}
+{"step":"red","ms":45350,"data":{"test":"Check(8000, null, 8000);","exception":"NullReferenceException","discountPassed":true}}
+{"step":"diff","ms":45428,"data":{"line":12,"old":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;"}}
+{"step":"rejected","ms":45430,"data":{"round":1,"feedback":"Last attempt: {\u0022line\u0022:12,\u0022replacement\u0022:\u0022return promo.Trim() == \\\u0022SAVE10\\\u0022 ? cents - 1000 : cents;\u0022,\u0022regression\u0022:\u0022Check(8000, null, 8000);\u0022,\u0022discount\u0022:\u0022Check(8000, \\\u0022SAVE10\\\u0022, 7000);\u0022} Rejected: Object reference not set to an instance of an object."}}
+{"step":"model","ms":45431,"data":{"round":2,"input":{"source":"public static class Pricing\n{\n    public static int Due(int cents, string promo)\n    {\n        if (cents \u003C 1000)\n            return cents;\n        return WithCoupon(cents, promo);\n    }\n\n    private static int WithCoupon(int cents, string promo)\n    {\n        return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;\n    }\n}\n","trace":"System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at \u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__5 in Program.cs:line 26","request":{"cents":8000,"promo":null},"feedback":"Last attempt: {\u0022line\u0022:12,\u0022replacement\u0022:\u0022return promo.Trim() == \\\u0022SAVE10\\\u0022 ? cents - 1000 : cents;\u0022,\u0022regression\u0022:\u0022Check(8000, null, 8000);\u0022,\u0022discount\u0022:\u0022Check(8000, \\\u0022SAVE10\\\u0022, 7000);\u0022} Rejected: Object reference not set to an instance of an object."}}}
+{"step":"chunk","ms":66949,"data":{"text":"LINE"}}
+{"step":"chunk","ms":67311,"data":{"text":" "}}
+{"step":"chunk","ms":67662,"data":{"text":"1"}}
+{"step":"chunk","ms":67945,"data":{"text":"2"}}
+{"step":"chunk","ms":68251,"data":{"text":"\n"}}
+{"step":"chunk","ms":68556,"data":{"text":"PATCH"}}
+{"step":"chunk","ms":68954,"data":{"text":" return"}}
+{"step":"chunk","ms":69335,"data":{"text":" promo"}}
+{"step":"chunk","ms":69669,"data":{"text":".Trim"}}
+{"step":"chunk","ms":70154,"data":{"text":"()"}}
+{"step":"chunk","ms":70468,"data":{"text":" =="}}
+{"step":"chunk","ms":70777,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":71164,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":71489,"data":{"text":"1"}}
+{"step":"chunk","ms":71768,"data":{"text":"0"}}
+{"step":"chunk","ms":72144,"data":{"text":"\u0022"}}
+{"step":"chunk","ms":72461,"data":{"text":" ?"}}
+{"step":"chunk","ms":72760,"data":{"text":" cents"}}
+{"step":"chunk","ms":73035,"data":{"text":" -"}}
+{"step":"chunk","ms":73319,"data":{"text":" "}}
+{"step":"chunk","ms":73542,"data":{"text":"1"}}
+{"step":"chunk","ms":74040,"data":{"text":"0"}}
+{"step":"chunk","ms":74484,"data":{"text":"0"}}
+{"step":"chunk","ms":74870,"data":{"text":"0"}}
+{"step":"chunk","ms":75178,"data":{"text":" :"}}
+{"step":"chunk","ms":75476,"data":{"text":" cents"}}
+{"step":"chunk","ms":75729,"data":{"text":";\n"}}
+{"step":"chunk","ms":76000,"data":{"text":"Check"}}
+{"step":"chunk","ms":76320,"data":{"text":"("}}
+{"step":"chunk","ms":76595,"data":{"text":"8"}}
+{"step":"chunk","ms":76976,"data":{"text":"0"}}
+{"step":"chunk","ms":77360,"data":{"text":"0"}}
+{"step":"chunk","ms":77702,"data":{"text":"0"}}
+{"step":"chunk","ms":78053,"data":{"text":","}}
+{"step":"chunk","ms":78453,"data":{"text":" null"}}
+{"step":"chunk","ms":78794,"data":{"text":","}}
+{"step":"chunk","ms":79060,"data":{"text":" "}}
+{"step":"chunk","ms":79397,"data":{"text":"8"}}
+{"step":"chunk","ms":79676,"data":{"text":"0"}}
+{"step":"chunk","ms":80001,"data":{"text":"0"}}
+{"step":"chunk","ms":80374,"data":{"text":"0"}}
+{"step":"chunk","ms":80712,"data":{"text":");\n"}}
+{"step":"chunk","ms":80992,"data":{"text":"Check"}}
+{"step":"chunk","ms":81373,"data":{"text":"("}}
+{"step":"chunk","ms":81680,"data":{"text":"8"}}
+{"step":"chunk","ms":82215,"data":{"text":"0"}}
+{"step":"chunk","ms":82542,"data":{"text":"0"}}
+{"step":"chunk","ms":82897,"data":{"text":"0"}}
+{"step":"chunk","ms":83202,"data":{"text":","}}
+{"step":"chunk","ms":83894,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":84477,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":84865,"data":{"text":"1"}}
+{"step":"chunk","ms":85233,"data":{"text":"0"}}
+{"step":"chunk","ms":85516,"data":{"text":"\u0022,"}}
+{"step":"chunk","ms":85831,"data":{"text":" "}}
+{"step":"chunk","ms":86125,"data":{"text":"7"}}
+{"step":"chunk","ms":86467,"data":{"text":"0"}}
+{"step":"chunk","ms":86735,"data":{"text":"0"}}
+{"step":"chunk","ms":87068,"data":{"text":"0"}}
+{"step":"chunk","ms":87395,"data":{"text":");"}}
+{"step":"chunk","ms":87687,"data":{"text":""}}
+{"step":"proposal","ms":87687,"data":{"line":12,"replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","regression":"Check(8000, null, 8000);","discount":"Check(8000, \u0022SAVE10\u0022, 7000);"}}
+{"step":"red","ms":87777,"data":{"test":"Check(8000, null, 8000);","exception":"NullReferenceException","discountPassed":true}}
+{"step":"diff","ms":87819,"data":{"line":12,"old":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;"}}
+{"step":"rejected","ms":87821,"data":{"round":2,"feedback":"Last attempt: {\u0022line\u0022:12,\u0022replacement\u0022:\u0022return promo.Trim() == \\\u0022SAVE10\\\u0022 ? cents - 1000 : cents;\u0022,\u0022regression\u0022:\u0022Check(8000, null, 8000);\u0022,\u0022discount\u0022:\u0022Check(8000, \\\u0022SAVE10\\\u0022, 7000);\u0022} Rejected: Object reference not set to an instance of an object."}}
+{"step":"model","ms":87821,"data":{"round":3,"input":{"source":"public static class Pricing\n{\n    public static int Due(int cents, string promo)\n    {\n        if (cents \u003C 1000)\n            return cents;\n        return WithCoupon(cents, promo);\n    }\n\n    private static int WithCoupon(int cents, string promo)\n    {\n        return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;\n    }\n}\n","trace":"System.NullReferenceException: Object reference not set to an instance of an object.\n   at Pricing.WithCoupon in Pricing.cs:line 12\n   at Pricing.Due in Pricing.cs:line 7\n   at \u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__5 in Program.cs:line 26","request":{"cents":8000,"promo":null},"feedback":"Last attempt: {\u0022line\u0022:12,\u0022replacement\u0022:\u0022return promo.Trim() == \\\u0022SAVE10\\\u0022 ? cents - 1000 : cents;\u0022,\u0022regression\u0022:\u0022Check(8000, null, 8000);\u0022,\u0022discount\u0022:\u0022Check(8000, \\\u0022SAVE10\\\u0022, 7000);\u0022} Rejected: Object reference not set to an instance of an object."}}}
+{"step":"chunk","ms":109756,"data":{"text":"LINE"}}
+{"step":"chunk","ms":110208,"data":{"text":" "}}
+{"step":"chunk","ms":110506,"data":{"text":"1"}}
+{"step":"chunk","ms":110928,"data":{"text":"2"}}
+{"step":"chunk","ms":111198,"data":{"text":"\n"}}
+{"step":"chunk","ms":111556,"data":{"text":"PATCH"}}
+{"step":"chunk","ms":112049,"data":{"text":" return"}}
+{"step":"chunk","ms":112560,"data":{"text":" promo"}}
+{"step":"chunk","ms":112973,"data":{"text":".Trim"}}
+{"step":"chunk","ms":113436,"data":{"text":"()"}}
+{"step":"chunk","ms":114177,"data":{"text":" =="}}
+{"step":"chunk","ms":114623,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":115045,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":115425,"data":{"text":"1"}}
+{"step":"chunk","ms":115783,"data":{"text":"0"}}
+{"step":"chunk","ms":116331,"data":{"text":"\u0022"}}
+{"step":"chunk","ms":117026,"data":{"text":" ?"}}
+{"step":"chunk","ms":117526,"data":{"text":" cents"}}
+{"step":"chunk","ms":118128,"data":{"text":" -"}}
+{"step":"chunk","ms":118686,"data":{"text":" "}}
+{"step":"chunk","ms":119116,"data":{"text":"1"}}
+{"step":"chunk","ms":119614,"data":{"text":"0"}}
+{"step":"chunk","ms":120403,"data":{"text":"0"}}
+{"step":"chunk","ms":120952,"data":{"text":"0"}}
+{"step":"chunk","ms":121526,"data":{"text":" :"}}
+{"step":"chunk","ms":121943,"data":{"text":" cents"}}
+{"step":"chunk","ms":122327,"data":{"text":";\n"}}
+{"step":"chunk","ms":122955,"data":{"text":"Check"}}
+{"step":"chunk","ms":123575,"data":{"text":"("}}
+{"step":"chunk","ms":124008,"data":{"text":"8"}}
+{"step":"chunk","ms":124333,"data":{"text":"0"}}
+{"step":"chunk","ms":124939,"data":{"text":"0"}}
+{"step":"chunk","ms":125503,"data":{"text":"0"}}
+{"step":"chunk","ms":125808,"data":{"text":","}}
+{"step":"chunk","ms":126186,"data":{"text":" null"}}
+{"step":"chunk","ms":126701,"data":{"text":","}}
+{"step":"chunk","ms":127282,"data":{"text":" "}}
+{"step":"chunk","ms":127665,"data":{"text":"8"}}
+{"step":"chunk","ms":128019,"data":{"text":"0"}}
+{"step":"chunk","ms":128444,"data":{"text":"0"}}
+{"step":"chunk","ms":128908,"data":{"text":"0"}}
+{"step":"chunk","ms":129245,"data":{"text":");\n"}}
+{"step":"chunk","ms":129647,"data":{"text":"Check"}}
+{"step":"chunk","ms":130082,"data":{"text":"("}}
+{"step":"chunk","ms":130441,"data":{"text":"8"}}
+{"step":"chunk","ms":130757,"data":{"text":"0"}}
+{"step":"chunk","ms":131269,"data":{"text":"0"}}
+{"step":"chunk","ms":131597,"data":{"text":"0"}}
+{"step":"chunk","ms":132093,"data":{"text":","}}
+{"step":"chunk","ms":132582,"data":{"text":" \u0022"}}
+{"step":"chunk","ms":133008,"data":{"text":"SAVE"}}
+{"step":"chunk","ms":133588,"data":{"text":"1"}}
+{"step":"chunk","ms":134031,"data":{"text":"0"}}
+{"step":"chunk","ms":134548,"data":{"text":"\u0022,"}}
+{"step":"chunk","ms":134880,"data":{"text":" "}}
+{"step":"chunk","ms":135422,"data":{"text":"7"}}
+{"step":"chunk","ms":136048,"data":{"text":"0"}}
+{"step":"chunk","ms":136847,"data":{"text":"0"}}
+{"step":"chunk","ms":137403,"data":{"text":"0"}}
+{"step":"chunk","ms":137872,"data":{"text":");"}}
+{"step":"chunk","ms":138253,"data":{"text":""}}
+{"step":"proposal","ms":138259,"data":{"line":12,"replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","regression":"Check(8000, null, 8000);","discount":"Check(8000, \u0022SAVE10\u0022, 7000);"}}
+{"step":"red","ms":138388,"data":{"test":"Check(8000, null, 8000);","exception":"NullReferenceException","discountPassed":true}}
+{"step":"diff","ms":138423,"data":{"line":12,"old":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;","replacement":"return promo.Trim() == \u0022SAVE10\u0022 ? cents - 1000 : cents;"}}
+{"step":"rejected","ms":138424,"data":{"round":3,"feedback":"Last attempt: {\u0022line\u0022:12,\u0022replacement\u0022:\u0022return promo.Trim() == \\\u0022SAVE10\\\u0022 ? cents - 1000 : cents;\u0022,\u0022regression\u0022:\u0022Check(8000, null, 8000);\u0022,\u0022discount\u0022:\u0022Check(8000, \\\u0022SAVE10\\\u0022, 7000);\u0022} Rejected: Object reference not set to an instance of an object."}}
+{"step":"blocked","ms":138424,"data":{"rollback":true}}
