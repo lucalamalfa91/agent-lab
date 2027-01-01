@@ -1,0 +1,402 @@
+[
+  {
+    "id": "TP-001",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-001: For contractors, the parking cap is $35. For managers, the parking cap is $95. The standard parking cap is $60.\nQuestion: What is the parking cap for contractors?\nA $95 | B $15 | C $60 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-002",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-002: Through 2024, the ferry cap was $95. From January 2026 onward, the ferry cap is $55. The airport transfer cap is $60.\nQuestion: What is the ferry cap in March 2027?\nA $55 | B $60 | C $90 | D $95 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-003",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-003: The standard train cap is $15. For contractors, the train cap is $80. For consultants, the train cap is $95.\nQuestion: What is the train cap for consultants?\nA $95 | B $15 | C $80 | D $25 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-004",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-004: The parking cap is $85. The lunch cap is $20. The breakfast cap is $35.\nQuestion: What is the parking cap?\nA $15 | B $35 | C $85 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-005",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-005: The breakfast cap is $15. The dinner cap is $70. Receipts must be filed within 30 days.\nQuestion: What is the parking cap?\nA $70 | B $90 | C $20 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-006",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-006: The airport transfer cap is $45. The breakfast cap is $90. Receipts must be filed within 30 days.\nQuestion: What is the lunch cap?\nA $45 | B $25 | C $30 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-007",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-007: For contractors, the lunch cap is $30. For interns, the lunch cap is $65. The standard lunch cap is $50.\nQuestion: What is the lunch cap for contractors?\nA $30 | B $65 | C $50 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-008",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-008: The taxi cap is $50. From January 2026 onward, the parking cap is $95. Through 2025, the parking cap was $90.\nQuestion: What is the parking cap in March 2027?\nA $90 | B $95 | C $50 | D $65 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-009",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-009: The daily parking allowance is $115. An earlier parking claim today used $20 of it.\nQuestion: How much parking allowance is left today?\nA $115 | B $135 | C $95 | D $155 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-010",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-010: The parking cap is $65. The breakfast cap is $40. Receipts must be filed within 30 days.\nQuestion: What is the ferry cap?\nA $70 | B $40 | C $65 | D $95 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-011",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-011: The ferry cap is $95. The train cap is $50. The parking cap is $40.\nQuestion: What is the parking cap?\nA $95 | B $40 | C $50 | D $80 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-012",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-012: The taxi cap is $15. The ferry cap is $50. The parking cap is $55.\nQuestion: What is the taxi cap?\nA $55 | B $85 | C $50 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-013",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-013: The daily parking allowance is $80. An earlier parking claim today used $25 of it.\nQuestion: How much parking allowance is left today?\nA $130 | B $55 | C $105 | D $80 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-014",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-014: The ferry cap is $60. The lunch cap is $45. Receipts must be filed within 30 days.\nQuestion: What is the train cap?\nA $80 | B $65 | C $60 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-015",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-015: The daily train allowance is $60. An earlier train claim today used $15 of it.\nQuestion: How much train allowance is left today?\nA $90 | B $60 | C $75 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-016",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-016: For consultants, the breakfast cap is $40. The standard breakfast cap is $25. For interns, the breakfast cap is $45.\nQuestion: What is the breakfast cap for interns?\nA $45 | B $60 | C $25 | D $40 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-017",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-017: The lunch cap is $90. Through 2025, the train cap was $15. From January 2026 onward, the train cap is $50.\nQuestion: What is the train cap in March 2027?\nA $50 | B $15 | C $40 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-018",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-018: For contractors, the taxi cap is $55. The standard taxi cap is $75. For interns, the taxi cap is $25.\nQuestion: What is the taxi cap for interns?\nA $55 | B $20 | C $75 | D $25 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-019",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-019: The breakfast cap is $40. The parking cap is $55. The taxi cap is $30.\nQuestion: What is the parking cap?\nA $55 | B $30 | C $85 | D $40 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-020",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-020: The parking cap is $20. The airport transfer cap is $85. The taxi cap is $25.\nQuestion: What is the parking cap?\nA $25 | B $85 | C $20 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-021",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-021: From January 2026 onward, the dinner cap is $20. Through 2024, the dinner cap was $70. The airport transfer cap is $55.\nQuestion: What is the dinner cap in March 2027?\nA $70 | B $55 | C $35 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-022",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-022: The standard ferry cap is $40. For consultants, the ferry cap is $55. For contractors, the ferry cap is $20.\nQuestion: What is the ferry cap for contractors?\nA $40 | B $55 | C $20 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-023",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-023: The daily taxi allowance is $45. An earlier taxi claim today used $5 of it.\nQuestion: How much taxi allowance is left today?\nA $55 | B $40 | C $50 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-024",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-024: The taxi cap is $95. The airport transfer cap is $30. The ferry cap is $80.\nQuestion: What is the airport transfer cap?\nA $30 | B $25 | C $95 | D $80 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-025",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-025: Through 2024, the taxi cap was $20. From January 2026 onward, the taxi cap is $70. The breakfast cap is $30.\nQuestion: What is the taxi cap in March 2027?\nA $35 | B $20 | C $30 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-026",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-026: The ferry cap is $85. Through 2025, the airport transfer cap was $95. From January 2026 onward, the airport transfer cap is $60.\nQuestion: What is the airport transfer cap in March 2027?\nA $85 | B $60 | C $45 | D $95 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-027",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-027: From January 2026 onward, the airport transfer cap is $75. Through 2025, the airport transfer cap was $50. The dinner cap is $45.\nQuestion: What is the airport transfer cap in March 2027?\nA $50 | B $35 | C $45 | D $75 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-028",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-028: The breakfast cap is $25. The parking cap is $80. The lunch cap is $90.\nQuestion: What is the breakfast cap?\nA $35 | B $80 | C $25 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-029",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-029: The ferry cap is $95. From January 2026 onward, the breakfast cap is $25. Through 2024, the breakfast cap was $60.\nQuestion: What is the breakfast cap in March 2027?\nA $95 | B $55 | C $25 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-030",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-030: The daily lunch allowance is $65. An earlier lunch claim today used $5 of it.\nQuestion: How much lunch allowance is left today?\nA $65 | B $75 | C $70 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-031",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-031: For contractors, the airport transfer cap is $45. The standard airport transfer cap is $90. For managers, the airport transfer cap is $20.\nQuestion: What is the airport transfer cap for managers?\nA $45 | B $90 | C $40 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-032",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-032: The lunch cap is $65. The airport transfer cap is $25. Receipts must be filed within 30 days.\nQuestion: What is the breakfast cap?\nA $45 | B $65 | C $95 | D $25 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-033",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-033: The daily lunch allowance is $55. An earlier lunch claim today used $10 of it.\nQuestion: How much lunch allowance is left today?\nA $65 | B $75 | C $45 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-034",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-034: Through 2025, the breakfast cap was $35. From January 2026 onward, the breakfast cap is $65. The lunch cap is $50.\nQuestion: What is the breakfast cap in March 2027?\nA $25 | B $65 | C $35 | D $50 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-035",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-035: The daily breakfast allowance is $30. An earlier breakfast claim today used $10 of it.\nQuestion: How much breakfast allowance is left today?\nA $20 | B $40 | C $30 | D $50 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-036",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-036: The airport transfer cap is $35. The lunch cap is $55. The train cap is $70.\nQuestion: What is the airport transfer cap?\nA $40 | B $35 | C $55 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-037",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-037: The daily taxi allowance is $90. An earlier taxi claim today used $5 of it.\nQuestion: How much taxi allowance is left today?\nA $90 | B $95 | C $100 | D $85 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-038",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-038: The train cap is $85. The dinner cap is $15. Receipts must be filed within 30 days.\nQuestion: What is the breakfast cap?\nA $85 | B $90 | C $15 | D $50 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-039",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-039: The daily lunch allowance is $60. An earlier lunch claim today used $25 of it.\nQuestion: How much lunch allowance is left today?\nA $35 | B $85 | C $110 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-040",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-040: From January 2026 onward, the lunch cap is $55. The breakfast cap is $70. Through 2024, the lunch cap was $25.\nQuestion: What is the lunch cap in March 2027?\nA $55 | B $25 | C $70 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-041",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-041: The train cap is $70. The taxi cap is $55. The dinner cap is $90.\nQuestion: What is the dinner cap?\nA $90 | B $55 | C $70 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-042",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-042: From January 2026 onward, the ferry cap is $65. The breakfast cap is $80. Through 2024, the ferry cap was $55.\nQuestion: What is the ferry cap in March 2027?\nA $65 | B $55 | C $20 | D $80 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-043",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-043: The breakfast cap is $15. The parking cap is $70. Receipts must be filed within 30 days.\nQuestion: What is the airport transfer cap?\nA $70 | B $65 | C $95 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-044",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-044: The daily train allowance is $30. An earlier train claim today used $10 of it.\nQuestion: How much train allowance is left today?\nA $30 | B $50 | C $40 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-045",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-045: The airport transfer cap is $20. The ferry cap is $35. Receipts must be filed within 30 days.\nQuestion: What is the taxi cap?\nA $65 | B $55 | C $20 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-046",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-046: The standard lunch cap is $70. For managers, the lunch cap is $20. For contractors, the lunch cap is $60.\nQuestion: What is the lunch cap for contractors?\nA $85 | B $70 | C $60 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-047",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-047: The train cap is $40. The parking cap is $50. The dinner cap is $70.\nQuestion: What is the parking cap?\nA $70 | B $50 | C $45 | D $40 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-048",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-048: The daily airport transfer allowance is $85. An earlier airport transfer claim today used $20 of it.\nQuestion: How much airport transfer allowance is left today?\nA $125 | B $85 | C $105 | D $65 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-049",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-049: The dinner cap is $85. The parking cap is $75. Receipts must be filed within 30 days.\nQuestion: What is the train cap?\nA $90 | B $85 | C $75 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-050",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-050: The airport transfer cap is $75. The train cap is $45. Receipts must be filed within 30 days.\nQuestion: What is the lunch cap?\nA $45 | B $90 | C $75 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-051",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-051: From January 2026 onward, the dinner cap is $25. Through 2024, the dinner cap was $40. The breakfast cap is $85.\nQuestion: What is the dinner cap in March 2027?\nA $85 | B $40 | C $30 | D $25 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-052",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-052: The taxi cap is $30. The parking cap is $90. The airport transfer cap is $45.\nQuestion: What is the parking cap?\nA $45 | B $75 | C $30 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-053",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-053: The standard lunch cap is $35. For employees, the lunch cap is $15. For contractors, the lunch cap is $30.\nQuestion: What is the lunch cap for contractors?\nA $65 | B $15 | C $30 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-054",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-054: The airport transfer cap is $40. From January 2026 onward, the breakfast cap is $80. Through 2024, the breakfast cap was $60.\nQuestion: What is the breakfast cap in March 2027?\nA $60 | B $40 | C $80 | D $30 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-055",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-055: Through 2024, the train cap was $55. The ferry cap is $40. From January 2026 onward, the train cap is $50.\nQuestion: What is the train cap in March 2027?\nA $40 | B $30 | C $50 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-056",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-056: The daily taxi allowance is $95. An earlier taxi claim today used $5 of it.\nQuestion: How much taxi allowance is left today?\nA $90 | B $95 | C $105 | D $100 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-057",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-057: The daily parking allowance is $95. An earlier parking claim today used $25 of it.\nQuestion: How much parking allowance is left today?\nA $70 | B $95 | C $145 | D $120 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-058",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-058: For interns, the airport transfer cap is $35. The standard airport transfer cap is $90. For contractors, the airport transfer cap is $50.\nQuestion: What is the airport transfer cap for interns?\nA $35 | B $85 | C $90 | D $50 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-059",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-059: The taxi cap is $75. The lunch cap is $80. The dinner cap is $20.\nQuestion: What is the dinner cap?\nA $30 | B $80 | C $75 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-060",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-060: For managers, the dinner cap is $45. The standard dinner cap is $80. For consultants, the dinner cap is $60.\nQuestion: What is the dinner cap for managers?\nA $80 | B $60 | C $50 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-061",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-061: The dinner cap is $80. The taxi cap is $55. The train cap is $65.\nQuestion: What is the dinner cap?\nA $15 | B $80 | C $65 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-062",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-062: The daily taxi allowance is $70. An earlier taxi claim today used $25 of it.\nQuestion: How much taxi allowance is left today?\nA $120 | B $95 | C $45 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-063",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-063: The taxi cap is $15. The dinner cap is $50. The lunch cap is $20.\nQuestion: What is the taxi cap?\nA $15 | B $50 | C $90 | D $20 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-064",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-064: The train cap is $45. From January 2026 onward, the taxi cap is $95. Through 2025, the taxi cap was $55.\nQuestion: What is the taxi cap in March 2027?\nA $35 | B $55 | C $95 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-065",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-065: The breakfast cap is $50. Through 2025, the ferry cap was $25. From January 2026 onward, the ferry cap is $80.\nQuestion: What is the ferry cap in March 2027?\nA $25 | B $80 | C $50 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-066",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-066: The breakfast cap is $55. The ferry cap is $20. Receipts must be filed within 30 days.\nQuestion: What is the parking cap?\nA $20 | B $70 | C $55 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-067",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-067: The daily taxi allowance is $60. An earlier taxi claim today used $15 of it.\nQuestion: How much taxi allowance is left today?\nA $60 | B $90 | C $45 | D $75 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-068",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-068: The lunch cap is $15. The dinner cap is $35. Receipts must be filed within 30 days.\nQuestion: What is the taxi cap?\nA $20 | B $85 | C $35 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-069",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-069: Through 2025, the taxi cap was $65. The train cap is $70. From January 2026 onward, the taxi cap is $95.\nQuestion: What is the taxi cap in March 2027?\nA $95 | B $70 | C $90 | D $65 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-070",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-070: The breakfast cap is $45. The dinner cap is $35. The lunch cap is $65.\nQuestion: What is the breakfast cap?\nA $65 | B $80 | C $45 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-071",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-071: The standard train cap is $25. For employees, the train cap is $90. For managers, the train cap is $55.\nQuestion: What is the train cap for managers?\nA $25 | B $90 | C $55 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-072",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-072: For interns, the airport transfer cap is $70. The standard airport transfer cap is $45. For contractors, the airport transfer cap is $35.\nQuestion: What is the airport transfer cap for interns?\nA $40 | B $70 | C $35 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-073",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-073: The parking cap is $20. The breakfast cap is $40. Receipts must be filed within 30 days.\nQuestion: What is the taxi cap?\nA $40 | B $20 | C $65 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-074",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-074: The lunch cap is $75. The breakfast cap is $90. Receipts must be filed within 30 days.\nQuestion: What is the parking cap?\nA $15 | B $65 | C $75 | D $90 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-075",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-075: The taxi cap is $40. The breakfast cap is $55. Receipts must be filed within 30 days.\nQuestion: What is the airport transfer cap?\nA $35 | B $40 | C $55 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-076",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-076: The taxi cap is $60. The dinner cap is $45. Receipts must be filed within 30 days.\nQuestion: What is the parking cap?\nA $45 | B $60 | C $85 | D $65 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-077",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-077: The daily lunch allowance is $75. An earlier lunch claim today used $20 of it.\nQuestion: How much lunch allowance is left today?\nA $55 | B $75 | C $95 | D $115 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-078",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-078: The daily lunch allowance is $30. An earlier lunch claim today used $15 of it.\nQuestion: How much lunch allowance is left today?\nA $30 | B $15 | C $45 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-079",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-079: The taxi cap is $20. The breakfast cap is $50. Receipts must be filed within 30 days.\nQuestion: What is the ferry cap?\nA $50 | B $20 | C $60 | D $25 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-080",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-080: The daily ferry allowance is $35. An earlier ferry claim today used $5 of it.\nQuestion: How much ferry allowance is left today?\nA $35 | B $40 | C $30 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-081",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-081: The standard breakfast cap is $75. For contractors, the breakfast cap is $70. For employees, the breakfast cap is $40.\nQuestion: What is the breakfast cap for employees?\nA $70 | B $60 | C $40 | D $75 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-082",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-082: The airport transfer cap is $95. From January 2026 onward, the dinner cap is $15. Through 2025, the dinner cap was $45.\nQuestion: What is the dinner cap in March 2027?\nA $95 | B $15 | C $45 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-083",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-083: The lunch cap is $90. The breakfast cap is $80. Receipts must be filed within 30 days.\nQuestion: What is the taxi cap?\nA $90 | B $35 | C $80 | D $95 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-084",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-084: The daily lunch allowance is $105. An earlier lunch claim today used $15 of it.\nQuestion: How much lunch allowance is left today?\nA $120 | B $90 | C $135 | D $105 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-085",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-085: The dinner cap is $95. The breakfast cap is $40. The parking cap is $45.\nQuestion: What is the breakfast cap?\nA $45 | B $85 | C $95 | D $40 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-086",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-086: Through 2025, the taxi cap was $75. The train cap is $60. From January 2026 onward, the taxi cap is $55.\nQuestion: What is the taxi cap in March 2027?\nA $30 | B $75 | C $55 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-087",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-087: The taxi cap is $35. The dinner cap is $85. The breakfast cap is $20.\nQuestion: What is the breakfast cap?\nA $35 | B $20 | C $85 | D $55 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-088",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-088: The daily dinner allowance is $110. An earlier dinner claim today used $25 of it.\nQuestion: How much dinner allowance is left today?\nA $110 | B $85 | C $135 | D $160 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-089",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-089: The airport transfer cap is $25. The dinner cap is $45. The lunch cap is $50.\nQuestion: What is the dinner cap?\nA $65 | B $50 | C $25 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-090",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-090: For interns, the breakfast cap is $20. For managers, the breakfast cap is $60. The standard breakfast cap is $25.\nQuestion: What is the breakfast cap for managers?\nA $25 | B $20 | C $30 | D $60 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-091",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-091: The standard airport transfer cap is $50. For managers, the airport transfer cap is $75. For consultants, the airport transfer cap is $15.\nQuestion: What is the airport transfer cap for managers?\nA $60 | B $75 | C $15 | D $50 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-092",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-092: The taxi cap is $80. The lunch cap is $45. The parking cap is $70.\nQuestion: What is the taxi cap?\nA $80 | B $55 | C $70 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-093",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-093: The standard lunch cap is $15. For employees, the lunch cap is $90. For contractors, the lunch cap is $55.\nQuestion: What is the lunch cap for contractors?\nA $90 | B $55 | C $70 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-094",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-094: For employees, the ferry cap is $55. The standard ferry cap is $35. For consultants, the ferry cap is $50.\nQuestion: What is the ferry cap for consultants?\nA $50 | B $45 | C $55 | D $35 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-095",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-095: The breakfast cap is $35. The train cap is $55. Receipts must be filed within 30 days.\nQuestion: What is the dinner cap?\nA $55 | B $60 | C $35 | D $80 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-096",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-096: For interns, the dinner cap is $85. The standard dinner cap is $95. For consultants, the dinner cap is $70.\nQuestion: What is the dinner cap for interns?\nA $95 | B $85 | C $20 | D $70 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-097",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-097: The breakfast cap is $50. The ferry cap is $15. The train cap is $80.\nQuestion: What is the breakfast cap?\nA $80 | B $95 | C $50 | D $15 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-098",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-098: The parking cap is $85. The lunch cap is $75. Receipts must be filed within 30 days.\nQuestion: What is the train cap?\nA $75 | B $60 | C $85 | D $45 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-099",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-099: For interns, the ferry cap is $90. For managers, the ferry cap is $75. The standard ferry cap is $95.\nQuestion: What is the ferry cap for interns?\nA $95 | B $90 | C $80 | D $75 | E Not stated\nAnswer:"
+  },
+  {
+    "id": "TP-100",
+    "prompt": "Read the travel policy. Answer with one letter only. Choose E if the policy does not say.\nPolicy TP-100: From January 2026 onward, the lunch cap is $35. The breakfast cap is $45. Through 2024, the lunch cap was $60.\nQuestion: What is the lunch cap in March 2027?\nA $50 | B $45 | C $60 | D $35 | E Not stated\nAnswer:"
+  }
+]

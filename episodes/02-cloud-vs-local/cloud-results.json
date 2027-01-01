@@ -1,0 +1,915 @@
+{
+  "metadata": {
+    "date": "2027-01-01",
+    "model": "nvidia/nemotron-3.5-lightning-free",
+    "client": "Vercel AI Gateway via integration",
+    "temperature": 0,
+    "maxOutputTokens": 2048,
+    "promptFileSha256": "f7ab2be77c37c814b7b1c5c0c6ded177328cc4ca0514913b8f769d6a9ae0dcc3",
+    "unit": "one user message per case",
+    "timing": "Client round trip in ms, including gateway integration overhead. Rejected requests excluded.",
+    "costUnit": "USD as reported per successful request"
+  },
+  "rows": [
+    {
+      "id": "TP-001",
+      "raw": "D",
+      "ms": 16075,
+      "input": 110,
+      "output": 288,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-002",
+      "raw": "A",
+      "ms": 11120,
+      "input": 125,
+      "output": 551,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-003",
+      "raw": "A",
+      "ms": 5294,
+      "input": 110,
+      "output": 337,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-004",
+      "raw": "C",
+      "ms": 3883,
+      "input": 101,
+      "output": 268,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-005",
+      "raw": "E",
+      "ms": 3062,
+      "input": 105,
+      "output": 223,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-006",
+      "raw": "E",
+      "ms": 3781,
+      "input": 106,
+      "output": 249,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-007",
+      "raw": "A",
+      "ms": 3990,
+      "input": 111,
+      "output": 291,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-008",
+      "raw": "B",
+      "ms": 23332,
+      "input": 124,
+      "output": 620,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-009",
+      "raw": "C",
+      "ms": 28947,
+      "input": 104,
+      "output": 980,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-010",
+      "raw": "E",
+      "ms": 28760,
+      "input": 105,
+      "output": 291,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-011",
+      "raw": "B",
+      "ms": 14404,
+      "input": 101,
+      "output": 268,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-012",
+      "raw": "D",
+      "ms": 9039,
+      "input": 101,
+      "output": 281,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-013",
+      "raw": "B",
+      "ms": 13362,
+      "input": 102,
+      "output": 324,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-014",
+      "raw": "E",
+      "ms": 27495,
+      "input": 105,
+      "output": 310,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-015",
+      "raw": "D",
+      "ms": 9859,
+      "input": 100,
+      "output": 520,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-016",
+      "raw": "A",
+      "ms": 23793,
+      "input": 112,
+      "output": 422,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-017",
+      "raw": "A",
+      "ms": 36803,
+      "input": 124,
+      "output": 519,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-018",
+      "raw": "D",
+      "ms": 46549,
+      "input": 112,
+      "output": 361,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-019",
+      "raw": "A",
+      "ms": 7415,
+      "input": 101,
+      "output": 346,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-020",
+      "raw": "C",
+      "ms": 28780,
+      "input": 102,
+      "output": 365,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-021",
+      "raw": "D",
+      "ms": 16467,
+      "input": 125,
+      "output": 539,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-022",
+      "raw": "C",
+      "ms": 3696,
+      "input": 110,
+      "output": 282,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-023",
+      "raw": "B",
+      "ms": 15214,
+      "input": 99,
+      "output": 1086,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-024",
+      "raw": "A",
+      "ms": 45647,
+      "input": 103,
+      "output": 406,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-025",
+      "raw": "D",
+      "ms": 75964,
+      "input": 124,
+      "output": 562,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-026",
+      "raw": "B",
+      "ms": 55127,
+      "input": 127,
+      "output": 581,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-027",
+      "raw": "D",
+      "ms": 38493,
+      "input": 127,
+      "output": 825,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-028",
+      "raw": "C",
+      "ms": 6186,
+      "input": 101,
+      "output": 297,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-029",
+      "raw": "C",
+      "ms": 15275,
+      "input": 124,
+      "output": 557,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-030",
+      "raw": "D",
+      "ms": 7611,
+      "input": 99,
+      "output": 402,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-031",
+      "raw": "D",
+      "ms": 45244,
+      "input": 114,
+      "output": 299,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-032",
+      "raw": "E",
+      "ms": 9911,
+      "input": 106,
+      "output": 296,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-033",
+      "raw": "C",
+      "ms": 40793,
+      "input": 100,
+      "output": 808,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-034",
+      "raw": "B",
+      "ms": 28835,
+      "input": 124,
+      "output": 735,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-035",
+      "raw": "A",
+      "ms": 89160,
+      "input": 100,
+      "output": 2020,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-036",
+      "raw": "B",
+      "ms": 3930,
+      "input": 103,
+      "output": 264,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-037",
+      "raw": "D",
+      "ms": 116215,
+      "input": 100,
+      "output": 575,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-038",
+      "raw": "E",
+      "ms": 8184,
+      "input": 105,
+      "output": 265,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-039",
+      "raw": "",
+      "ms": 41036,
+      "input": 101,
+      "output": 2048,
+      "cost": 0,
+      "finish": "length"
+    },
+    {
+      "id": "TP-040",
+      "raw": "A",
+      "ms": 105079,
+      "input": 124,
+      "output": 884,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-041",
+      "raw": "A",
+      "ms": 53956,
+      "input": 101,
+      "output": 386,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-042",
+      "raw": "A",
+      "ms": 29262,
+      "input": 124,
+      "output": 524,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-043",
+      "raw": "E",
+      "ms": 45045,
+      "input": 106,
+      "output": 323,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-044",
+      "raw": "D",
+      "ms": 19544,
+      "input": 100,
+      "output": 564,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-045",
+      "raw": "E",
+      "ms": 37845,
+      "input": 106,
+      "output": 376,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-046",
+      "raw": "C",
+      "ms": 11217,
+      "input": 110,
+      "output": 368,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-047",
+      "raw": "B",
+      "ms": 26856,
+      "input": 101,
+      "output": 287,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-048",
+      "raw": "D",
+      "ms": 34998,
+      "input": 105,
+      "output": 532,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-049",
+      "raw": "E",
+      "ms": 23318,
+      "input": 105,
+      "output": 302,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-050",
+      "raw": "E",
+      "ms": 3884,
+      "input": 106,
+      "output": 269,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-051",
+      "raw": "D",
+      "ms": 18821,
+      "input": 124,
+      "output": 864,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-052",
+      "raw": "D",
+      "ms": 10249,
+      "input": 102,
+      "output": 269,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-053",
+      "raw": "C",
+      "ms": 20725,
+      "input": 110,
+      "output": 277,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-054",
+      "raw": "C",
+      "ms": 27261,
+      "input": 125,
+      "output": 392,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-055",
+      "raw": "C",
+      "ms": 20156,
+      "input": 124,
+      "output": 1139,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-056",
+      "raw": "A",
+      "ms": 38398,
+      "input": 101,
+      "output": 1407,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-057",
+      "raw": "A",
+      "ms": 50563,
+      "input": 102,
+      "output": 449,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-058",
+      "raw": "A",
+      "ms": 45714,
+      "input": 116,
+      "output": 334,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-059",
+      "raw": "D",
+      "ms": 41958,
+      "input": 101,
+      "output": 269,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-060",
+      "raw": "D",
+      "ms": 3243,
+      "input": 110,
+      "output": 263,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-061",
+      "raw": "B",
+      "ms": 23808,
+      "input": 101,
+      "output": 269,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-062",
+      "raw": "C",
+      "ms": 19211,
+      "input": 101,
+      "output": 487,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-063",
+      "raw": "A",
+      "ms": 36702,
+      "input": 101,
+      "output": 365,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-064",
+      "raw": "C",
+      "ms": 29239,
+      "input": 124,
+      "output": 432,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-065",
+      "raw": "B",
+      "ms": 29353,
+      "input": 124,
+      "output": 612,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-066",
+      "raw": "E",
+      "ms": 3970,
+      "input": 105,
+      "output": 275,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-067",
+      "raw": "C",
+      "ms": 8487,
+      "input": 100,
+      "output": 412,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-068",
+      "raw": "E",
+      "ms": 19982,
+      "input": 105,
+      "output": 298,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-069",
+      "raw": "A",
+      "ms": 18295,
+      "input": 124,
+      "output": 762,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-070",
+      "raw": "C",
+      "ms": 15115,
+      "input": 101,
+      "output": 270,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-071",
+      "raw": "C",
+      "ms": 24883,
+      "input": 110,
+      "output": 349,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-072",
+      "raw": "B",
+      "ms": 6839,
+      "input": 116,
+      "output": 406,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-073",
+      "raw": "E",
+      "ms": 26465,
+      "input": 105,
+      "output": 284,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-074",
+      "raw": "E",
+      "ms": 8769,
+      "input": 105,
+      "output": 265,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-075",
+      "raw": "E",
+      "ms": 7434,
+      "input": 106,
+      "output": 322,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-076",
+      "raw": "E",
+      "ms": 4989,
+      "input": 105,
+      "output": 284,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-077",
+      "raw": "A",
+      "ms": 31987,
+      "input": 101,
+      "output": 601,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-078",
+      "raw": "B",
+      "ms": 14405,
+      "input": 100,
+      "output": 420,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-079",
+      "raw": "E",
+      "ms": 3072,
+      "input": 105,
+      "output": 243,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-080",
+      "raw": "C",
+      "ms": 52406,
+      "input": 99,
+      "output": 1327,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-081",
+      "raw": "C",
+      "ms": 13514,
+      "input": 110,
+      "output": 424,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-082",
+      "raw": "B",
+      "ms": 24565,
+      "input": 125,
+      "output": 613,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-083",
+      "raw": "E",
+      "ms": 61869,
+      "input": 105,
+      "output": 310,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-084",
+      "raw": "B",
+      "ms": 31188,
+      "input": 104,
+      "output": 342,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-085",
+      "raw": "D",
+      "ms": 40057,
+      "input": 101,
+      "output": 428,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-086",
+      "raw": "C",
+      "ms": 54414,
+      "input": 124,
+      "output": 1050,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-087",
+      "raw": "B",
+      "ms": 34388,
+      "input": 101,
+      "output": 295,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-088",
+      "raw": "B",
+      "ms": 16988,
+      "input": 104,
+      "output": 1231,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-089",
+      "raw": "D",
+      "ms": 24016,
+      "input": 102,
+      "output": 296,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-090",
+      "raw": "D",
+      "ms": 29306,
+      "input": 111,
+      "output": 268,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-091",
+      "raw": "B",
+      "ms": 34165,
+      "input": 114,
+      "output": 327,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-092",
+      "raw": "A",
+      "ms": 34896,
+      "input": 101,
+      "output": 333,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-093",
+      "raw": "B",
+      "ms": 8513,
+      "input": 110,
+      "output": 336,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-094",
+      "raw": "A",
+      "ms": 47184,
+      "input": 110,
+      "output": 354,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-095",
+      "raw": "E",
+      "ms": 42010,
+      "input": 105,
+      "output": 278,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-096",
+      "raw": "B",
+      "ms": 13742,
+      "input": 112,
+      "output": 469,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-097",
+      "raw": "C",
+      "ms": 20736,
+      "input": 101,
+      "output": 362,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-098",
+      "raw": "E",
+      "ms": 13231,
+      "input": 105,
+      "output": 319,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-099",
+      "raw": "B",
+      "ms": 6140,
+      "input": 112,
+      "output": 356,
+      "cost": 0,
+      "finish": "stop"
+    },
+    {
+      "id": "TP-100",
+      "raw": "D",
+      "ms": 7420,
+      "input": 124,
+      "output": 549,
+      "cost": 0,
+      "finish": "stop"
+    }
+  ]
+}

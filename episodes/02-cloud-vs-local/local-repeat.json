@@ -1,0 +1,830 @@
+{
+  "metadata": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "quantization": "Q4_K_M",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "promptFileSha256": "f7ab2be77c37c814b7b1c5c0c6ded177328cc4ca0514913b8f769d6a9ae0dcc3",
+    "runtime": "node-llama-cpp 3.12.0",
+    "node": "v24.24.0",
+    "host": "linux / x64 / AMD EPYC 9V74 80-Core Processor",
+    "isolation": "Linux seccomp denies socket and connect during inference",
+    "threads": 5,
+    "gpu": false,
+    "contextSize": 1024,
+    "maxTokens": 5,
+    "temperature": 0,
+    "seed": 42,
+    "loadMs": 1175.753,
+    "warmup": {
+      "id": "warmup",
+      "raw": "A Green",
+      "ms": 187.166,
+      "inputTokens": 33,
+      "outputTokens": 2,
+      "stop": "eos"
+    },
+    "peakRssMiB": 749.37
+  },
+  "rows": [
+    {
+      "id": "TP-001",
+      "raw": "D",
+      "ms": 430.921,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-002",
+      "raw": "B",
+      "ms": 354.459,
+      "inputTokens": 117,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-003",
+      "raw": "C",
+      "ms": 369.395,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-004",
+      "raw": "C",
+      "ms": 329.996,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-005",
+      "raw": "D",
+      "ms": 280.164,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-006",
+      "raw": "D",
+      "ms": 332.68,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-007",
+      "raw": "A",
+      "ms": 293.969,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-008",
+      "raw": "B",
+      "ms": 370.847,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-009",
+      "raw": "D",
+      "ms": 327.916,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-010",
+      "raw": "E",
+      "ms": 270.783,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-011",
+      "raw": "C",
+      "ms": 335.779,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-012",
+      "raw": "D",
+      "ms": 320.361,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-013",
+      "raw": "D",
+      "ms": 279.647,
+      "inputTokens": 94,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-014",
+      "raw": "E",
+      "ms": 280.462,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-015",
+      "raw": "D",
+      "ms": 310.471,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-016",
+      "raw": "C",
+      "ms": 305.847,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-017",
+      "raw": "D",
+      "ms": 318.223,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-018",
+      "raw": "C",
+      "ms": 309.044,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-019",
+      "raw": "B",
+      "ms": 277.793,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-020",
+      "raw": "C",
+      "ms": 288.21,
+      "inputTokens": 94,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-021",
+      "raw": "D",
+      "ms": 343.276,
+      "inputTokens": 117,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-022",
+      "raw": "C",
+      "ms": 440.01,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-023",
+      "raw": "D",
+      "ms": 343.693,
+      "inputTokens": 91,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-024",
+      "raw": "C",
+      "ms": 371.11,
+      "inputTokens": 95,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-025",
+      "raw": "C",
+      "ms": 370.157,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-026",
+      "raw": "D",
+      "ms": 336.998,
+      "inputTokens": 119,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-027",
+      "raw": "C",
+      "ms": 384.446,
+      "inputTokens": 119,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-028",
+      "raw": "C",
+      "ms": 331.434,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-029",
+      "raw": "C",
+      "ms": 350.135,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-030",
+      "raw": "D",
+      "ms": 355.176,
+      "inputTokens": 91,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-031",
+      "raw": "B",
+      "ms": 337,
+      "inputTokens": 106,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-032",
+      "raw": "B",
+      "ms": 294.872,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-033",
+      "raw": "D",
+      "ms": 317.367,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-034",
+      "raw": "B",
+      "ms": 344.782,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-035",
+      "raw": "C",
+      "ms": 278.181,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-036",
+      "raw": "B",
+      "ms": 273.099,
+      "inputTokens": 95,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-037",
+      "raw": "D",
+      "ms": 291.751,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-038",
+      "raw": "E",
+      "ms": 325.18,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-039",
+      "raw": "D",
+      "ms": 270.995,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-040",
+      "raw": "C",
+      "ms": 380.516,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-041",
+      "raw": "C",
+      "ms": 277.826,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-042",
+      "raw": "E",
+      "ms": 374.239,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-043",
+      "raw": "D",
+      "ms": 365.795,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-044",
+      "raw": "D",
+      "ms": 305.109,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-045",
+      "raw": "C",
+      "ms": 287.717,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-046",
+      "raw": "C",
+      "ms": 327.912,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-047",
+      "raw": "B",
+      "ms": 293.64,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-048",
+      "raw": "B",
+      "ms": 296.507,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-049",
+      "raw": "E",
+      "ms": 314.28,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-050",
+      "raw": "C",
+      "ms": 325.815,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-051",
+      "raw": "D",
+      "ms": 357.947,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-052",
+      "raw": "C",
+      "ms": 316.429,
+      "inputTokens": 94,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-053",
+      "raw": "C",
+      "ms": 326.565,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-054",
+      "raw": "B",
+      "ms": 340.608,
+      "inputTokens": 117,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-055",
+      "raw": "C",
+      "ms": 349.445,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-056",
+      "raw": "B",
+      "ms": 288.379,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-057",
+      "raw": "B",
+      "ms": 286.157,
+      "inputTokens": 94,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-058",
+      "raw": "C",
+      "ms": 388.695,
+      "inputTokens": 106,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-059",
+      "raw": "C",
+      "ms": 360.764,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-060",
+      "raw": "D",
+      "ms": 299.863,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-061",
+      "raw": "B",
+      "ms": 310.569,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-062",
+      "raw": "D",
+      "ms": 322.081,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-063",
+      "raw": "A",
+      "ms": 319.067,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-064",
+      "raw": "C",
+      "ms": 410.234,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-065",
+      "raw": "C",
+      "ms": 340.502,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-066",
+      "raw": "E",
+      "ms": 287.593,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-067",
+      "raw": "D",
+      "ms": 301.03,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-068",
+      "raw": "D",
+      "ms": 315.412,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-069",
+      "raw": "D",
+      "ms": 342.924,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-070",
+      "raw": "C",
+      "ms": 330.401,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-071",
+      "raw": "B",
+      "ms": 292.699,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-072",
+      "raw": "C",
+      "ms": 303.453,
+      "inputTokens": 106,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-073",
+      "raw": "E",
+      "ms": 263.368,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-074",
+      "raw": "E",
+      "ms": 309.327,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-075",
+      "raw": "E",
+      "ms": 279.634,
+      "inputTokens": 97,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-076",
+      "raw": "E",
+      "ms": 264.585,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-077",
+      "raw": "B",
+      "ms": 309.94,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-078",
+      "raw": "D",
+      "ms": 272.805,
+      "inputTokens": 92,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-079",
+      "raw": "E",
+      "ms": 294.807,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-080",
+      "raw": "D",
+      "ms": 326.585,
+      "inputTokens": 91,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-081",
+      "raw": "C",
+      "ms": 301.648,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-082",
+      "raw": "B",
+      "ms": 349.586,
+      "inputTokens": 117,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-083",
+      "raw": "E",
+      "ms": 254.905,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-084",
+      "raw": "D",
+      "ms": 266.352,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-085",
+      "raw": "C",
+      "ms": 283.027,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-086",
+      "raw": "C",
+      "ms": 395.591,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-087",
+      "raw": "C",
+      "ms": 324.356,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-088",
+      "raw": "E",
+      "ms": 293.284,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-089",
+      "raw": "C",
+      "ms": 270.623,
+      "inputTokens": 94,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-090",
+      "raw": "B",
+      "ms": 297.735,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-091",
+      "raw": "B",
+      "ms": 328.394,
+      "inputTokens": 106,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-092",
+      "raw": "A",
+      "ms": 320.223,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-093",
+      "raw": "D",
+      "ms": 297.018,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-094",
+      "raw": "C",
+      "ms": 340.164,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-095",
+      "raw": "C",
+      "ms": 338.51,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-096",
+      "raw": "A",
+      "ms": 343.509,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-097",
+      "raw": "C",
+      "ms": 269.602,
+      "inputTokens": 93,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-098",
+      "raw": "E",
+      "ms": 270.527,
+      "inputTokens": 96,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-099",
+      "raw": "E",
+      "ms": 349.101,
+      "inputTokens": 102,
+      "outputTokens": 1,
+      "stop": "eos"
+    },
+    {
+      "id": "TP-100",
+      "raw": "C",
+      "ms": 443.232,
+      "inputTokens": 116,
+      "outputTokens": 1,
+      "stop": "eos"
+    }
+  ]
+}

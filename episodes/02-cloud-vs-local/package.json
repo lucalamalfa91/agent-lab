@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@node-llama-cpp/linux-x64": "3.12.0",
+    "node-llama-cpp": "3.12.0"
+  },
+  "name": "agent-lab-ep02-local",
+  "private": true
+}
